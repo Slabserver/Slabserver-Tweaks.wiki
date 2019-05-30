@@ -1,28 +1,28 @@
 # All Slabserver season 2 tweaks
 
 **Datapack features:**
-* [All advancements](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/advancements.md#slabserver-advancements)
-* [All recipes](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/recipes.md#slabserver-recipes)
-* [All loot tables](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/loottables.md#slabserver-loot-tables)
+* [All advancements](../Slabserver-Advancements)
+* [All recipes](../Slabserver-Recipes)
+* [All loot tables](../Slabserver-Loot-tables)
 
 **Fun additions:**
-* [Alpha](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/alpha.md#alpha)
-* [Disc 11 puzzle](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/disc11.md#disc-11)
-* [Fight Club](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/fightclub.md#fight-club)
-* [Particles](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/playerparticles.md#player-particles)
+* [Alpha](../Alpha)
+* [Disc 11 puzzle](../Disc-11)
+* [Fight Club](../Fight-Club)
+* [Particles](../Player-particles)
 
 **Quality of life additions:**
-* [Dynmap](http://map.slabserver.org/)
-* [Discord integration](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/discordsrv.md#discord-integration)
-* [Etho's wrench](https://github.com/GoldenDelicios/block_rotator/blob/master/WrenchModes.md#wrench-modes)
-* [World generation](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/worldgen.md#custom-world-generation)
+* [Dynmap](../Dynmap)
+* [Discord integration](../Discord-integration)
+* [Etho's wrench](../Wrench)
+* [World generation](../Custom-World-Generation)
 
 **Multiplayer balance:**
-* [Elytra](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/loottables.md#ender-dragon)
-* [Shulker boxes](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/shulkers.md#ender-evolution)
-* [Mansions](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/mansions.md#mansion-regeneration)
-* [50% Sleeping](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/sleep.md#50-or-5-total-requirement-for-sleep)
+* [Elytra](../Obtaining-elytra)
+* [Shulker boxes](../Ender-Evolution)
+* [Mansions](../Mansion-regeneration)
+* [50% Sleeping](../50%25-Sleep-requirement)
 
 **Fixes:**
-* [Lightning does not set fire on most blocks](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/lightningfix.md#lightning-fix)
-* [Fish spawning capped](https://github.com/GoldenDelicios/slabserver-tweaks/blob/master/season2/docs/fishfix.md#fish-lag-fix)
+* [Lightning does not set fire on most blocks](../Lightning-fix)
+* [Fish spawning capped](../Fish-lag-fix)
