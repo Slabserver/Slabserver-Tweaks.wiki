@@ -1,4 +1,4 @@
-Etho's wrench is a custom tool that allows rotation of a number of blocks, including glazed terracotta, redstone components, rails, logs, and pillars. It is currently unobtainable on Season 3.
+Etho's wrench is a custom tool that allows rotation of a number of blocks, including glazed terracotta, redstone components, rails, logs, and pillars. It is obtainable by purchasing it from Jeff for 64 redstone blocks at the final level of the Tunnel.
 
 * Using right-click while holding the wrench in your main hand will attempt to rotate the block the player is aiming at.
 * Using right-click while holding the wrench in your off hand will change the wrench's mode.
