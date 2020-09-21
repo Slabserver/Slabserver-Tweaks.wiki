@@ -17,7 +17,7 @@
 * [Elytra](Obtaining-elytra)
 * [Shulker boxes](Ender-Evolution)
 * [Mansions](Mansion-regeneration)
-* [50% Sleeping](50%25-Sleep-requirement)
+* [Reduced sleep requirement](Reduced-sleep-requirement)
 
 **Fixes:**
 * [Lightning does not set fire on most blocks](Lightning-fix)
