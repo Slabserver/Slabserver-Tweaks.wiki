@@ -1,7 +1,6 @@
-# Spoilers ahead!
-If you wish to discover the advancements on your own, click away now.
+![Spoilers ahead!](https://cdn.discordapp.com/attachments/671906364246851604/765619073731264542/unknown.png)
+## If you wish to explore these advancements on your own, click away from this page.
 
-***
 
 ## Getting started
 | Name | Description | Notes |
