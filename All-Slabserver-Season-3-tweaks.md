@@ -16,8 +16,8 @@
 **Multiplayer balance:**
 * [Elytra](Obtaining-elytra)
 * [Shulker boxes](Ender-Evolution)
-* [Mansions](Mansion-regeneration)
 * [Reduced sleep requirement](Reduced-sleep-requirement)
+* [Resource world](Resource-world)
 
 **Fixes:**
 * [Lightning does not set fire on most blocks](Lightning-fix)
