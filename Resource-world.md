@@ -1,0 +1,7 @@
+Resource world FAQ: http://resourceworld.slabserver.org/  
+Each world is generated with a random seed and is given a name by the community. Below are the names and seeds of past resource worlds.
+
+| Name | Seed |
+|-----------|----------------------|
+| Archibald | -4888636446932664480 |
+| Bertha |  6834827587083975909 |
