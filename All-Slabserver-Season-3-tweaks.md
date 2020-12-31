@@ -21,3 +21,4 @@
 
 **Fixes:**
 * [Lightning does not set fire on most blocks](Lightning-fix)
+* [The End platform does not delete shulker boxes](Shulker-saver)
