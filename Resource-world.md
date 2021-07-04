@@ -8,4 +8,5 @@ Each world is generated with a random seed and is given a name by the community.
 | Carla         | -5192052431420922401 |  1 Nov 2020 | 31 Dec 2020 | Server was updated to 1.16.4 midway |
 | Doofenshmirtz | 2006743674344950750  |  1 Jan 2021 | 28 Feb 2021 | |
 | Éowyn         | -1588630742022677600 |  1 Mar 2021 | 30 Apr 2021 | |
-| Fridge        |                      |  1 May 2021 |             | Permanent snow in all pre-generated terrain |
+| Fridge        | -4554408162308813088 |  1 May 2021 |  3 Jul 2021 | Permanent snow in all pre-generated terrain |
+| Galapagos     |                      |  4 Jul 2021 |             | Server was updated to 1.17 before start date |
