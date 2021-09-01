@@ -9,4 +9,5 @@ Each world is generated with a random seed and is given a name by the community.
 | Doofenshmirtz | 2006743674344950750  |  1 Jan 2021 | 28 Feb 2021 | |
 | Éowyn         | -1588630742022677600 |  1 Mar 2021 | 30 Apr 2021 | |
 | Fridge        | -4554408162308813088 |  1 May 2021 |  3 Jul 2021 | Permanent snow in all pre-generated terrain |
-| Galapagos     |                      |  4 Jul 2021 |             | Server was updated to 1.17 before start date |
+| Galapagos     |  3896607992722693697 |  4 Jul 2021 |  1 Sep 2021 | Server was updated to 1.17 before start date, 1.17.1 midway |
+| Hades         |                      |  2 Sep 2021 |             | |
