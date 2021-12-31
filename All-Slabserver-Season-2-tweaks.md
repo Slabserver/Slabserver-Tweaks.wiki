@@ -12,7 +12,7 @@
 * [Particles](Player-particles)
 
 **Quality of life additions:**
-* [Dynmap](Dynmap)
+* [Dynmap](Dynmap-(Season-2))
 * [Discord integration](Discord-integration)
 * [Etho's wrench](Wrench-(Season-2))
 * [World generation](Custom-World-Generation)
