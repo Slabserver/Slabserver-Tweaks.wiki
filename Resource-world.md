@@ -12,4 +12,5 @@ Each world is generated with a random seed and is given a name by the community.
 | Galapagos     |  3896607992722693697 |  4 Jul 2021 |  1 Sep 2021 | Server was updated to 1.17 before start date, 1.17.1 midway |
 | Hades         |  2937044591070885575 |  2 Sep 2021 |  1 Nov 2021 | |
 | Isaac         | -2242454984366879002 |  2 Nov 2021 |  8 Jan 2022 | |
-| Juan          |                      |  9 Jan 2022 |             | Server was updated to 1.18.1 before start date |
+| Juan          |  8427879102710625428 |  9 Jan 2022 |  1 Mar 2022 | Server was updated to 1.18.1 before start date |
+| Kermit        |                      |  2 Mar 2022 |             | |
