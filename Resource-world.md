@@ -13,4 +13,5 @@ Each world is generated with a random seed and is given a name by the community.
 | Hades         |  2937044591070885575 |  2 Sep 2021 |  1 Nov 2021 | |
 | Isaac         | -2242454984366879002 |  2 Nov 2021 |  8 Jan 2022 | |
 | Juan          |  8427879102710625428 |  9 Jan 2022 |  1 Mar 2022 | Server was updated to 1.18.1 before start date |
-| Kermit        |                      |  2 Mar 2022 |             | |
+| Kermit        |  2741090946145712282 |  2 Mar 2022 |  1 May 2022 | Server was updated to 1.18.2 midway |
+| Llanfair      |                      |  2 May 2022 |             | |
