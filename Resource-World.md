@@ -1,4 +1,4 @@
-# Resource World FAQ
+# FAQ
 
 #### What is the Resource World?
 
