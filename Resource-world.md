@@ -1,6 +1,68 @@
-Resource world FAQ: http://resourceworld.slabserver.org/  
-Each world is generated with a random seed and is given a name by the community. Below are the names and seeds of past resource worlds.
+# Resource World FAQ
 
+#### What is the Resource World?
+
+The Resource World is an extension of Slabserver, with no worldborder and a periodically resetting Overworld, Nether, and End. Our goal is to alleviate the increasing item scarcity that occurs on multiplayer servers.
+
+#### How do I enter the Resource World?
+
+The resource world is accessed by enderpearling through the worldborder.
+
+#### How do I exit the Resource World?
+
+In these unfamiliar lands, a small reminder of home can still be found. When you wish to find your way back, travel to 0,0.
+
+
+#### What will synchronise between the Main World and Resource World?
+
+Inventories, Ender Chests, advancements, statistics, and status effects will synchronise between the worlds.
+
+Additionally, a wide variety of mobs will be transported alongside the player when transitioning between worlds, if they are in close proximity to the player while doing so.
+
+
+#### How often does the Resource World reset?
+
+Resets occur every two months, on the 1st of that respective month. The Resource World will go offline 24 hours prior to this, to allow for pre-generation of the new seed.
+
+
+#### What seed will the Resource World be using?
+The seed will be completely randomised for each reset. Exciting!
+
+#### Where can I find the previous Resource World seeds?
+
+Previous seeds can be found [below](https://github.com/Slabserver/Slabserver-Tweaks/wiki/Resource-world/_edit#previous-seeds).
+
+
+#### What are the different names for each Resource World?
+
+Each reset of the Resource World is affectionately named, as a way of referring to and differentiating from previous iterations. Before each reset, names can be suggested and voted on in the #resource-world-poll channel on Discord.
+
+Staff will review the results, potentially veto suggestions, and pick the top 5 names to advance to the second round of voting. The second round of voting will happen in-game in a designated building at Spawn, where each player may vote for only one name. Previous names can be found [below](https://github.com/Slabserver/Slabserver-Tweaks/wiki/Resource-world/_edit#previous-seeds).
+
+#### Are there any Rule Changes in the Resource World?
+
+Death Games will not be allowed.
+
+#### How does sleeping, respawning and dying work in the Resource World?
+
+You may sleep but cannot set your spawn in the Resource World, and as such cannot respawn there. Dying in the Resource World, or returning through the End Portal, will place you back at your bed or worldspawn on the Main Server.
+
+_N.B: This is largely due to technical reasons, but also to avoid players establishing bases in the Resource World. The RW is a wilderness, and so you must balance the risk/reward as you continue to explore._
+
+#### Will Map items transfer between worlds?
+
+Due to Minecraft referencing maps via a number ID, there is no simple way of making map items transfer across worlds. Therefore each world will have its own separate maps, though remember that Resource World maps will be lost upon a reset.
+
+#### Do plugins and datapacks work in the Resource World?
+
+Almost all plugins and datapacks should work in the Resource World. This is with the exception of The Tunnel - do not jump into the void expecting to enter!
+
+#### Does the Dragon Egg respawn in the Resource World?
+
+The Dragon Egg does not respawn.
+
+
+# Previous Seeds
 | Name          | Seed                 | Start date  | End date    | Notes       |
 |---------------|----------------------|-------------|-------------|-------------|
 | Archibald     | -4888636446932664480 | 13 Jun 2020 | 28 Aug 2020 | Minecraft version was 1.15.2 |
