@@ -45,9 +45,9 @@ Death Games will not be allowed.
 
 #### How does sleeping, respawning and dying work in the Resource World?
 
-You may sleep but cannot set your spawn in the Resource World, and as such cannot respawn there. Dying in the Resource World, or returning through the End Portal, will place you back at your bed or worldspawn on the Main Server.
+You may set respawn points in the Resource World. Dying or returning through the End Portal in the Resource World will place you back at your spawn point in the Resource World if you have one, or at your spawn point in the Main World otherwise.
 
-_N.B: This is largely due to technical reasons, but also to avoid players establishing bases in the Resource World. The RW is a wilderness, and so you must balance the risk/reward as you continue to explore._
+These spawn points are temporary and only affect respawning in the Resource World. Dying or returning through the End Portal in the Main World will not return you to the Resource World if your spawn point was set there.
 
 #### Will Map items transfer between worlds?
 
