@@ -19,6 +19,7 @@
 * [Reduced sleep requirement](Reduced-sleep-requirement)
 * [Resource world](Resource-world)
 
-**Fixes:**
+**Anti-grief:**
 * [Lightning does not set fire on most blocks](Lightning-fix)
 * [The End platform does not delete shulker boxes](Shulker-saver)
+* [Reduced enderman griefing](Reduced-enderman-griefing)
