@@ -78,4 +78,4 @@ The Dragon Egg does not respawn.
 | Kermit        |  2741090946145712282 |  2 Mar 2022 |  1 May 2022 | Server was updated to 1.18.2 midway |
 | Llanfair      | -5429996414099500859 |  2 May 2022 | 18 Jun 2022 | |
 | Minicio       |  1850574930457343945 | 19 Jun 2022 |  1 Sep 2022 | Server was updated to 1.19 before start date, 1.19.2 midway |
-| Nexus         |                      |  2 Sep 2022 |             | |
+| Nexus         | -5945292161751369182 |  2 Sep 2022 |  1 Nov 2022 | |
