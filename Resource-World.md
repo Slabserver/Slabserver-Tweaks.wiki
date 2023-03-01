@@ -80,3 +80,5 @@ The Dragon Egg does not respawn.
 | Minicio       |  1850574930457343945 | 19 Jun 2022 |  1 Sep 2022 | Server was updated to 1.19 before start date, 1.19.2 midway |
 | Nexus         | -5945292161751369182 |  2 Sep 2022 |  1 Nov 2022 | |
 | Osvaldo       | -7354031038625390089 |  2 Nov 2022 |  6 Jan 2023 | Slight delay in reset due to staff being busy over New Years|
+| Pi            |  5715690349866668860 |  7 Jan 2023 |  1 Mar 2023 | |
+| Quetzalcoatl  |                      |  2 Mar 2023 |             | |
