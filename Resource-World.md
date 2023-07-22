@@ -82,4 +82,5 @@ The Dragon Egg does not respawn.
 | Osvaldo       | -7354031038625390089 |  2 Nov 2022 |  6 Jan 2023 | Slight delay in reset due to staff being busy over New Years |
 | Pi            |  5715690349866668860 |  7 Jan 2023 |  1 Mar 2023 | |
 | Quetzalcoatl  |  4703221883194676838 |  2 Mar 2023 |  1 May 2023 | |
-| Roflcopter    |                      |  2 May 2023 |             | |
+| Roflcopter    |  5026297584213045765 |  2 May 2023 | 22 Jul 2023 | |
+| Shade-E-E's   |                      | 23 Jul 2023 |             | Server was updated to 1.20.1 before start date |
