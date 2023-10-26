@@ -83,4 +83,5 @@ The Dragon Egg does not respawn.
 | Pi            |  5715690349866668860 |  7 Jan 2023 |  1 Mar 2023 | |
 | Quetzalcoatl  |  4703221883194676838 |  2 Mar 2023 |  1 May 2023 | |
 | Roflcopter    |  5026297584213045765 |  2 May 2023 | 22 Jul 2023 | |
-| Shade-E-E's   |                      | 23 Jul 2023 |             | Server was updated to 1.20.1 before start date |
+| Shade-E-E's   |  5953111357696297530 | 23 Jul 2023 |  1 Sep 2023 | Server was updated to 1.20.1 before start date |
+| Taxes         |                      |  2 Sep 2023 |             | |
