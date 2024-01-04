@@ -85,4 +85,5 @@ The Dragon Egg does not respawn.
 | Roflcopter    |  5026297584213045765 |  2 May 2023 | 22 Jul 2023 | |
 | Shade-E-E's   |  5953111357696297530 | 23 Jul 2023 |  1 Sep 2023 | Server was updated to 1.20.1 before start date |
 | Taxes         |  8832401762456325879 |  2 Sep 2023 |  1 Nov 2023 | Server was updated to 1.20.2 midway |
-| Underpants    |                      |  2 Nov 2023 |             | |
+| Underpants    |  2281358571050856293 |  2 Nov 2023 |  3 Jan 2023 | |
+| VeinMiner     |                      |  4 Jan 2023 |             | |
