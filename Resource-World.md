@@ -86,5 +86,5 @@ The Dragon Egg does not respawn.
 | Shade-E-E's   |  5953111357696297530 | 23 Jul 2023 |  1 Sep 2023 | Server was updated to 1.20.1 before start date |
 | Taxes         |  8832401762456325879 |  2 Sep 2023 |  1 Nov 2023 | Server was updated to 1.20.2 midway |
 | Underpants    |  2281358571050856293 |  2 Nov 2023 |  3 Jan 2024 | |
-| VeinMiner     | -6647637827993504305 |  4 Jan 2024 |  1 Mar 2024 | |
+| VeinMiner     | -6647637827993504305 |  4 Jan 2024 |  1 Mar 2024 | Server was updated to 1.20.4 midway |
 | Wyvern        |                      |  2 Mar 2024 |             | |
