@@ -1,0 +1,6 @@
+## Dispenser
+![](https://i.imgur.com/2o0aQAN.png)
+## Dyed shulker boxes
+![](https://i.imgur.com/uc4F0y6.gif)
+## Minecarts with blocks
+![](https://i.imgur.com/SPftGal.gif)
