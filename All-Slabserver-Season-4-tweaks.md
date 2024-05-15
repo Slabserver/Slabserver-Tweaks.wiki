@@ -1,0 +1,23 @@
+# All Slabserver season 4 tweaks
+
+**Datapack features:**
+* [All advancements](Slabserver-Advancements)
+* [All recipes](Slabserver-Recipes)
+
+**Fun additions:**
+* [Alpha](Alpha)
+
+**Quality of life additions:**
+* [Dynmap](Dynmap)
+* [Discord Integration](Discord-integration)
+* [Etho's Wrench](Wrench)
+
+**Multiplayer balance:**
+* [Elytra](Obtaining-elytra)
+* [Reduced sleep requirement](Reduced-sleep-requirement)
+* [Resource world](Resource-world)
+
+**Anti-grief:**
+* [Lightning does not set fire on most blocks](Lightning-fix)
+* [The End platform does not delete Shulker Boxes](Shulker-saver)
+* [Reduced Enderman Griefing](Reduced-enderman-griefing)
