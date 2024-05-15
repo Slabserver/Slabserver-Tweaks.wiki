@@ -2,7 +2,7 @@
 
 **Datapack features:**
 * [All advancements](Slabserver-Advancements)
-* [All recipes](Slabserver-Recipes)
+* [All recipes](https://github.com/Slabserver/Slabserver-Tweaks/wiki/Slabserver-Recipes-(Season-4))
 
 **Fun additions:**
 * [Alpha](Alpha)
