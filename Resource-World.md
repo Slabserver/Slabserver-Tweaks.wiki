@@ -89,5 +89,5 @@ The Dragon Egg does not respawn.
 | VeinMiner     | -6647637827993504305 |  4 Jan 2024 |  1 Mar 2024 | Server was updated to 1.20.4 midway |
 | Wyvern        |   547929578486744579 |  2 Mar 2024 |  1 Apr 2024 | |
 | XXIV          |  4032748689494824798 |  2 Apr 2024 | 10 May 2024 | |
-| Yggdrasil     |   961092246590726606 | 11 May 2024 | 13 Jun 2024 | |
-| Zenith        |                      | 14 Jun 2024 | | |
+| Yggdrasil     |   961092246590726606 | 11 May 2024 | 15 Jun 2024 | |
+| Zenith        |                      | 16 Jun 2024 | | |
