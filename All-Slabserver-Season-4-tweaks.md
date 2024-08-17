@@ -11,6 +11,8 @@
 * [Dynmap](Dynmap)
 * [Discord Integration](Discord-integration)
 * [Etho's Wrench](Wrench)
+* [Invisible Item Frames](Invisible-Item-Frames)
+* [Increased time for Phantom spawning](Phantom-Spawning)
 
 **Multiplayer balance:**
 * [Elytra](Obtaining-elytra)
