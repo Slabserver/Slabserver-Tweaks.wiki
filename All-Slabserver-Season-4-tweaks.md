@@ -6,6 +6,7 @@
 
 **Fun additions:**
 * [Alpha](Alpha)
+* [Initiation Candle](Initiation-Candle)
 
 **Quality of life additions:**
 * [Dynmap](Dynmap)
