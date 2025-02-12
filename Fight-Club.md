@@ -1,3 +1,5 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+
 A secret boxing ring hidden under the Monument.
 
 * Entering the boxing ring with wool of the same color in both hands will convert the wool into powerful boxing gloves.
