@@ -1,3 +1,5 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+
 ## Dispenser
 ![](https://i.imgur.com/2o0aQAN.png)
 ## Dyed shulker boxes
