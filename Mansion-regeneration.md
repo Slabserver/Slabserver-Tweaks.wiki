@@ -1,3 +1,5 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+
 Select mansions will regenerate periodically to allow players to experience it in multiplayer.
 There are no mansions yet on the season 3 map.
 
