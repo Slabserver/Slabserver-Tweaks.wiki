@@ -1,3 +1,5 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+
 The Tunnel is a multi-stage puzzle designed for community completion in Season 3.
 
 To enter the Tunnel, you must jump into the void near the main End island with an Anachronistic Door in your inventory*. Just like the Elytra, the Anachronistic Door has a 40% chance of dropping from the Ender Dragon when slain, with +20% for each level of Looting, up to 100% for Looting III.
