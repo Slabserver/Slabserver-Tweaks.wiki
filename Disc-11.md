@@ -1,3 +1,5 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+
 A secret puzzle involving Disc 11. You can obtain an Etho head as a reward for completing it.
 
 * The Disc 11 puzzle is started by fighting the ender dragon, which will drop a Disc 11 when killed with the first clue.
