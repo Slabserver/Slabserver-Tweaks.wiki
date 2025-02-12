@@ -1,7 +1,5 @@
-Welcome to the slabserver-tweaks wiki!
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
 
-Here you can find documentation on tweaks we've added to Slabserver.
-
-### Slabserver
+### Prior Survival Season Tweaks
 * [Season 2 tweaks](All-Slabserver-Season-2-tweaks)
 * [Season 3 tweaks](All-Slabserver-Season-3-tweaks)
