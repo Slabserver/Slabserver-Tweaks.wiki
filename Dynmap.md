@@ -1,3 +1,5 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+
 *Server dynmap is accessible at [map.slabserver.org](https://map.slabserver.org)*
 
 ## Markers
