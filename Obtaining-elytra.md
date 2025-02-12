@@ -1,4 +1,5 @@
 # OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+# THE INFO ON THIS PAGE MAY BE OUT OF DATE!
 
 Elytra is dropped by the ender dragon when killed by the player with a 40% chance normally, increased by 20% for each level of looting.
 

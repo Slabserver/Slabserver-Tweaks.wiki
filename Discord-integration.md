@@ -1,4 +1,5 @@
 # OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+# THE INFO ON THIS PAGE MAY BE OUT OF DATE!
 
 Plugin for two-way communication between #ingamechat on Discord and Minecraft server chat.
 [Link.](https://www.spigotmc.org/resources/discordsrv.18494/)

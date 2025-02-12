@@ -1,4 +1,5 @@
 # OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+# THE INFO ON THIS PAGE MAY BE OUT OF DATE!
 
 ## Coral blocks
 ![](https://i.imgur.com/1J5JwQr.gif)

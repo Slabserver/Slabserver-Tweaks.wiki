@@ -1,4 +1,5 @@
 # OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+# THE INFO ON THIS PAGE MAY BE OUT OF DATE!
 
 * `/protect`: Barrier particles and totem use sound
 * `/boom`: Smoke/poof particles and a woosh sound

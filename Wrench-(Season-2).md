@@ -1,4 +1,5 @@
 # OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+# THE INFO ON THIS PAGE MAY BE OUT OF DATE!
 
 Etho's wrench is a custom tool that allows rotation of a number of blocks, including glazed terracotta, redstone components, rails, logs, and pillars. It is crafted by combining a fishing rod with an [Etho skull](https://github.com/GoldenDelicios/slabserver-tweaks/wiki/Disc-11).
 

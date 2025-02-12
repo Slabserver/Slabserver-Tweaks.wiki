@@ -1,4 +1,5 @@
 # OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+# THE INFO ON THIS PAGE MAY BE OUT OF DATE!
 
 Only 33% of active players in the Overworld, up to a maximum of 5 players total, need to be in bed to skip the night.
 

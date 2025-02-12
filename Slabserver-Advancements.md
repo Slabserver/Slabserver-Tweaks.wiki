@@ -1,4 +1,5 @@
 # OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+# THE INFO ON THIS PAGE MAY BE OUT OF DATE!
 
 ![Spoilers ahead!](https://cdn.discordapp.com/attachments/671906364246851604/765619073731264542/unknown.png)
 ## If you wish to explore these advancements on your own, click away from this page.

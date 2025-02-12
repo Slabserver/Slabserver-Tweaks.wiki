@@ -1,4 +1,5 @@
 # OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+# THE INFO ON THIS PAGE MAY BE OUT OF DATE!
 
 Mojang changed fires to only have a 42% chance of being put out by rain when block ticked, making lightning storms significantly more destructive to uncovered flammable buildings, especially in chunks loaded 24/7 like spawn.
 

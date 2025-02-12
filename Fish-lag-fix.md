@@ -1,4 +1,5 @@
 # OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+# THE INFO ON THIS PAGE MAY BE OUT OF DATE!
 
 In 1.13, fish could spawn in very large pack sizes, making it possible for 
 several hundreds of them to spawn in a single cycle, many times above the mob cap.
