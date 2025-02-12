@@ -1,3 +1,5 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+
 Select mansions will regenerate periodically to allow players to experience it in multiplayer.
 Only two mansions are capable of regenerating on the season 2 map.
 
