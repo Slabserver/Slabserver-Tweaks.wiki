@@ -1,3 +1,5 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+
 "Alpha" by C418 is the name of the 10-minute long credits song in Minecraft.
 It is not normally heard elsewhere in the game, but on Slabserver you can hear it on completing certain advancements.
 
