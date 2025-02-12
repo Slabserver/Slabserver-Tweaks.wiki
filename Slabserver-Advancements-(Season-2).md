@@ -1,3 +1,5 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+
 ## Getting started
 | Name | Description | Requirements, if different |
 |------|-------------|----------------------------|
