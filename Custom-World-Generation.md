@@ -1,3 +1,5 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+
 Chunks generated before 1.13 used a custom preset to improve the natural terrain.
 
 ## Above ground
