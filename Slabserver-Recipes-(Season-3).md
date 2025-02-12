@@ -1,3 +1,5 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+
 ## Coral blocks
 ![](https://i.imgur.com/1J5JwQr.gif)
 ## Dispenser
