@@ -1,3 +1,5 @@
+# OUR DOCUMENTATION HAS MOVED TO [SLABSERVER.ORG](http://slabserver.org/)!
+
 After the Ender Dragon was first defeated, four candles appeared where the Dragon Egg should have been, along with a mysterious book.
 
 ![image](https://github.com/user-attachments/assets/355ba211-0b64-46f3-bdb1-756ef015f038)
